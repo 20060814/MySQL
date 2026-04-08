@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<c3p0-config>
+    <named-config name="xzy_c3p0">
+        <!-- 数据库驱动 -->
+        <property name="driverClass">com.mysql.cj.jdbc.Driver</property>
+        <!-- 数据库地址：修改为你的数据库名 -->
+        <property name="jdbcUrl">jdbc:mysql://localhost:3306/xzy_db02?useSSL=false&amp;serverTimezone=Asia/Shanghai&amp;characterEncoding=utf8</property>
+        <!-- 数据库用户名和密码：修改为你自己的 -->
+        <property name="user">root</property>
+        <property name="password">xzy</property>
+
+        <!-- 连接池基础配置 -->
+        <property name="initialPoolSize">5</property>
+        <property name="maxPoolSize">10</property>
+        <property name="maxIdleTime">3000</property>
+    </named-config>
+</c3p0-config>
